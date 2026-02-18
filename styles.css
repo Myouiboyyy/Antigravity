@@ -1,0 +1,251 @@
+/* Global Styles & Variables */
+:root {
+    --bg-color: #F9F7F2;
+    /* Soft warm beige - Fondo principal */
+    --text-color: #3E2723;
+    /* Dark coffee - Texto principal */
+    --accent-color: #8D6E63;
+    /* Medium brown - Acentos */
+    --secondary-bg: #EFEBE9;
+    /* Slightly darker beige - Fondos secundarios */
+    --highlight: #D7CCC8;
+    /* Light brown - Destacados */
+    --link-color: #5D4037;
+    /* Brown for links */
+    --font-heading: 'Playfair Display', serif;
+    --font-body: 'Lato', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-body);
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+    font-family: var(--font-heading);
+    color: var(--text-color);
+    margin-bottom: 1rem;
+}
+
+a {
+    color: var(--link-color);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: var(--accent-color);
+    text-decoration: underline;
+}
+
+/* Header & Hero */
+/* Header & Hero Overlay */
+header {
+    background: linear-gradient(rgba(62, 39, 35, 0.7), rgba(62, 39, 35, 0.7)), url('tejedora.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    /* Parallax effect */
+    height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #fff;
+    /* White text for contrast */
+    border-bottom: none;
+    position: relative;
+}
+
+header .container {
+    z-index: 2;
+}
+
+header h1 {
+    font-size: 4rem;
+    font-weight: 700;
+    color: #fff;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    margin-bottom: 0.5rem;
+}
+
+header p.subtitle {
+    font-style: italic;
+    font-size: 1.5rem;
+    color: #D7CCC8;
+    /* Lighter beige for subtitle */
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+}
+
+/* Remove separate hero styling from previous version */
+
+
+/* Layout */
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+section {
+    margin-bottom: 4rem;
+    padding: 2rem;
+    background-color: #fff;
+    /* White cards for contrast but warm */
+    background-color: rgba(255, 255, 255, 0.6);
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(62, 39, 35, 0.05);
+}
+
+/* Grid for Case Studies */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.card {
+    background-color: var(--secondary-bg);
+    padding: 1.5rem;
+    border-radius: 8px;
+    border: 1px solid var(--highlight);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 4px;
+    margin-bottom: 1rem;
+    filter: sepia(0.3);
+    /* Slight sepia for vintage/earthy feel */
+    transition: filter 0.3s ease;
+}
+
+.card img:hover {
+    filter: sepia(0);
+}
+
+/* Images */
+.featured-img {
+    width: 100%;
+    max-height: 400px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 2rem;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 2rem;
+    background-color: var(--text-color);
+    color: var(--bg-color);
+    margin-top: 4rem;
+}
+
+footer a {
+    color: var(--highlight);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 2rem;
+    }
+
+    .container {
+        padding: 1rem;
+    }
+}
+
+/* Map Section */
+.map-container {
+    width: 100%;
+    height: 400px;
+    background-color: var(--secondary-bg);
+    border-radius: 8px;
+    overflow: hidden;
+    margin-top: 2rem;
+    border: 1px solid var(--highlight);
+}
+
+.map-container iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* Textile Patterns (CSS Images) */
+.pattern-box {
+    width: 100%;
+    height: 200px;
+    /* Default height */
+    border-radius: 8px;
+    margin-bottom: 2rem;
+    position: relative;
+    overflow: hidden;
+    background-color: var(--accent-color);
+}
+
+.hero-pattern {
+    height: 400px;
+    /* Complex quilt-like pattern */
+    background:
+        repeating-linear-gradient(45deg, #8D6E63 0, #8D6E63 10px, #F9F7F2 10px, #F9F7F2 20px),
+        repeating-linear-gradient(-45deg, #3E2723 0, #3E2723 5px, transparent 5px, transparent 20px);
+    background-blend-mode: multiply;
+    opacity: 0.9;
+}
+
+.quilt-1 {
+    /* Woven texture effect */
+    background:
+        linear-gradient(135deg, #d7ccc8 25%, transparent 25%) -50px 0,
+        linear-gradient(225deg, #d7ccc8 25%, transparent 25%) -50px 0,
+        linear-gradient(315deg, #d7ccc8 25%, transparent 25%),
+        linear-gradient(45deg, #d7ccc8 25%, transparent 25%);
+    background-size: 100px 100px;
+    background-color: #5D4037;
+}
+
+.quilt-2 {
+    /* Colorful (Earth tone) strips */
+    background: repeating-linear-gradient(90deg,
+            #3E2723,
+            #3E2723 10px,
+            #8D6E63 10px,
+            #8D6E63 20px,
+            #D7CCC8 20px,
+            #D7CCC8 30px);
+}
+
+.quilt-3 {
+    /* Checkered stitching */
+    background-image: radial-gradient(#3E2723 20%, transparent 20%),
+        radial-gradient(#3E2723 20%, transparent 20%);
+    background-color: #EFEBE9;
+    background-position: 0 0, 10px 10px;
+    background-size: 20px 20px;
+}
+
+.pattern-text {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    background: rgba(62, 39, 35, 0.8);
+    color: #fff;
+    padding: 0.5rem 1rem;
+    font-size: 0.8rem;
+    border-top-right-radius: 8px;
+}
